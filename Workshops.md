@@ -15,7 +15,7 @@
 14:00  Open discussions, pursuance  
 16:00      <River + walk>  
  
-###Side topics
+### Side topics
 * Discovery : identifiers + hashes 
 * Use cases : specific overlays eager for decent + provenanced details										
 * Current + past approaches: what remains, what happened to each
