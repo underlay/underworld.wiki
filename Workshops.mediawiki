@@ -1,0 +1,19 @@
+== Underlay workshop: August 17, 2018 ==
+
+:When:  Friday, August 17. 1000-1600 EST.			
+:Where: MIT Media Lab, E15-466
+:Who:   15 people in Cambridge + remote links 
+:What:  Compiled essays from attendees (what + why they built) 
+
+'''Schedule'''
+:Intro: Underlays and overlays, refining our understanding of the world.			
+# Knowledge stores : S1			 	 
+# Provenance graphs: contexts and approaches 		 	
+# Interop (no new standard) : interlayers, linking + updating, schemas		S3								
+# Designing for overlays    : examples, interfaces		S4			
+							
+'''Side topics '''					
+:Discovery : identifiers + hashes							
+:Use cases : specific overlays eager for decent + provenanced details										
+:Current + past approaches
+											
