@@ -5,6 +5,7 @@
 * What:  Discussion, compiled essays from attendees (what + why they built) 
 
 **Schedule**
+
 0. Intro: Underlays and overlays, refining our understanding of the world. 
 1. Knowledge stores : models and uses	  
 2. Provenance graphs: contexts and approaches 	 	
