@@ -1,4 +1,4 @@
-## Underlay workshop: August 17, 2018
+## Underlay workshop ℵ: August 17, 2018
 **When**:  Friday, August 17. 1000-1600 EST  
 **Where**: MIT Media Lab, E15-466  
 **Who**:   15 people in Cambridge + remote links  
