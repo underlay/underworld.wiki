@@ -5,7 +5,7 @@
 **What**:  Discussion, compiled essays from attendees (what + why they built), sheet of examples. 
 
 ### Schedule
-
+09:00      <Breakfast + coffee>  
 10:00  **Intros + framework**: Underlays and overlays.  Refining our understanding of the world.  
 10:30  **Knowledge stores**  : models and uses  
 11:15  **Provenance graphs** : contexts and approaches  
@@ -13,6 +13,7 @@
 12:45  **Interoperability**: interlayers, linking + updating, schemas. Avoiding new standards.  
 13:30  **Designing for overlays** : examples, interfaces  
 14:00  Open discussions, pursuance  
+16:00      <River walk>
  
 ###Side topics
 * Discovery : identifiers + hashes 
