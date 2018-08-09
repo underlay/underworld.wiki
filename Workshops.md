@@ -13,7 +13,7 @@
 12:45  **Interoperability**: interlayers, linking + updating, schemas. Avoiding new standards.  
 13:30  **Designing for overlays** : examples, interfaces  
 14:00  Open discussions, pursuance  
-16:00      <River walk>
+16:00      <River + walk>  
  
 ###Side topics
 * Discovery : identifiers + hashes 
