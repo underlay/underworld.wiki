@@ -21,3 +21,14 @@
 * Current + past approaches: what remains, what happened to each
 * Connecting with Joint Roadmaps ([open science](http://jrost.org), collective knowledge)
 										
+### Attendees
+Travis Rich, KFG
+Danny Hillis, KFG
+SJ Klein, KFG
+Joel Gustafson, KFG
+Gabe Stein, KFG
+
+Matt Zumwalt, Protocol Labs
+Chris Taggart, Open Corporates
+James Weis, Nest.Bio
+Conor White-Sullivan, Roam
