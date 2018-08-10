@@ -1,3 +1,4 @@
-A collection of documentation and plans related to the Underlay project.
+Documentation and plans related to the Underlay project.
 
-[Workshops](Workshops)
+[Workshops](Workshops) : Workshop ℵ on August 17 at the MIT Media Lab.
+
