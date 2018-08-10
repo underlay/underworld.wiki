@@ -25,10 +25,11 @@
 Travis Rich, KFG  
 Danny Hillis, KFG  
 SJ Klein, KFG  
-Joel Gustafson, KFG  
+Joel Gustafson, KFG + PL
 Gabe Stein, KFG  
 
 Matt Zumwalt, Protocol Labs  
 Chris Taggart, Open Corporates  
+Alan Ransil, Cool Composites + PL  
 James Weis, Nest.Bio  
 Conor White-Sullivan, Roam  
