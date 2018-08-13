@@ -4,11 +4,15 @@
 **Who**:   15 people in Cambridge + remote links  
 **What**:  Discussion, compiled essays from attendees (what + why they built), sheet of examples. 
 
+Come learn about the Underlay and share your ideas about the current state of public knowledge graphs and their provenance.
+
+We will have 4 brief topical sessions, with followups in the afternoon.  Remote participation welcome - let us know if you are interested in joining for part of the day.  
+
 ### Schedule
 09:00      <Breakfast + coffee>  
 10:00  **Intros + framework**: Underlays and overlays.  Refining our understanding of the world.  
 10:30  **Knowledge stores**  : models and uses  
-11:15  **Provenance graphs** : contexts and approaches  
+11:15  **Provenance** : contexts and approaches  
 11:45      <Lunch + sun>  
 12:45  **Interoperability**: interlayers, linking + updating, schemas. Avoiding new standards.  
 13:30  **Designing for overlays** : examples, interfaces  
@@ -20,6 +24,9 @@
 * Use cases : specific overlays eager for decent + provenanced details										
 * Current + past approaches: what remains, what happened to each
 * Connecting with Joint Roadmaps ([open science](http://jrost.org), collective knowledge)
+* Layering: Reasons to granularize sources and data, and separate these from presentation layers
+* Provenance types + uses: where, who, how, when; for reputation, availability + multiplicity, reproducibility + reproducedness; source links vs prov graphs
+
 										
 ### Attendees
 Travis Rich, KFG  
@@ -33,3 +40,4 @@ Chris Taggart, Open Corporates
 Alan Ransil, Cool Composites + PL  
 James Weis, Nest.Bio  
 Conor White-Sullivan, Roam  
+Sarah Schwettmann, Neuro
