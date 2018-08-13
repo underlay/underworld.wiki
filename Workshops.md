@@ -32,7 +32,7 @@ We will have 4 brief topical sessions, with followups in the afternoon.  Remote 
 Travis Rich, KFG  
 Danny Hillis, KFG  
 SJ Klein, KFG  
-Joel Gustafson, KFG + PL
+Joel Gustafson, KFG + PL  
 Gabe Stein, KFG  
 
 Matt Zumwalt, Protocol Labs  
