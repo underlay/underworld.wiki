@@ -36,8 +36,12 @@ Joel Gustafson, KFG + PL
 Gabe Stein, KFG  
 
 Matt Zumwalt, Protocol Labs  
+Sarah Schwettmann, Neuro
 Chris Taggart, Open Corporates  
 Alan Ransil, Cool Composites + PL  
-James Weis, Nest.Bio  
 Conor White-Sullivan, Roam  
-Sarah Schwettmann, Neuro
+James Weis, Nest.Bio  (morning)
+Blake Elias
+Jodi Schneider, Linked data + meta-science (remote)
+
+Invites out: Helen Bailey, Erin Fahy, Christina Harlowe
