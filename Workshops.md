@@ -40,8 +40,8 @@ Sarah Schwettmann, Neuro
 Chris Taggart, Open Corporates  
 Alan Ransil, Cool Composites + PL  
 Conor White-Sullivan, Roam  
-James Weis, Nest.Bio  (morning)
-Blake Elias
-Jodi Schneider, Linked data + meta-science (remote)
+James Weis, Nest.Bio  (morning)  
+Blake Elias  
+Jodi Schneider, Linked data + meta-science (remote)  
 
-Invites out: Helen Bailey, Erin Fahy, Christina Harlowe
+Invites out: Helen Bailey, Erin Fahy, Christina Harlowe, Adam Marblestone
