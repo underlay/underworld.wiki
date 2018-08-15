@@ -4,7 +4,7 @@
 **Who**:   15 people in Cambridge + remote links  
 **What**:  Discussion, compiled essays from attendees (what + why they built), sheet of examples. 
 
-Come learn about the Underlay and share your ideas about the current state of public knowledge graphs and their provenance.
+Come learn about the [Underlay project](http://underlay.mit.edu]) and share your ideas about the current state of public knowledge graphs and their provenance.
 
 We will have 4 brief topical sessions, with followups in the afternoon.  Remote participation welcome - let us know if you are interested in joining for part of the day.  
 
@@ -12,7 +12,7 @@ We will have 4 brief topical sessions, with followups in the afternoon.  Remote 
 09:00      <Breakfast + coffee>  
 10:00  **Intros + framework**: Underlays and overlays.  Refining our understanding of the world.  
 10:30  **Knowledge stores**  : models and uses  
-11:15  **Provenance** : contexts and approaches  
+11:15  **Provenance** : traversing provenance trees; contexts and approaches  
 11:45      <Lunch + sun>  
 12:45  **Interoperability**: interlayers, linking + updating, schemas. Avoiding new standards.  
 13:30  **Designing for overlays** : examples, interfaces  
@@ -29,19 +29,21 @@ We will have 4 brief topical sessions, with followups in the afternoon.  Remote 
 
 										
 ### Attendees
-Travis Rich, KFG  
+Travis Rich, KFG   
 Danny Hillis, KFG  
 SJ Klein, KFG  
-Joel Gustafson, KFG + PL  
+Joel Gustafson, KFG + PL   
 Gabe Stein, KFG  
 
-Matt Zumwalt, Protocol Labs  
-Sarah Schwettmann, Neuro
-Chris Taggart, Open Corporates  
+Matt Zumwalt, Protocol Labs    
+Sarah Schwettmann, Neuro  
+Chris Taggart, Open Corporates   
 Alan Ransil, Cool Composites + PL  
 Conor White-Sullivan, Roam  
 James Weis, Nest.Bio  (morning)  
-Blake Elias  
+Victoria Stodden (remote)
+Blake Elias   
 Jodi Schneider, Linked data + meta-science (remote)  
+Dan Whaley (remote)  
 
 Invites out: Helen Bailey, Erin Fahy, Christina Harlowe, Adam Marblestone
