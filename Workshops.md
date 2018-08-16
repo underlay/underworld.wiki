@@ -29,22 +29,23 @@ We will have 4 brief topical sessions, with followups in the afternoon.  Remote 
 
 										
 ### Attendees
-Travis Rich, KFG   
-Danny Hillis, KFG  
-SJ Klein, KFG  
-Joel Gustafson, KFG + PL   
-Gabe Stein, KFG  
 Catherine Ahearn, KFG
+Danny Hillis, KFG  
+Gabe Stein, KFG  
+Joel Gustafson, KFG + PL   
+SJ Klein, KFG  
+Travis Rich, KFG   
 
 Matt Zumwalt, Protocol Labs    
 Sarah Schwettmann, Neuro  
 Chris Taggart, Open Corporates   
 Alan Ransil, Cool Composites + PL  
-Conor White-Sullivan, Roam  
 Victoria Stodden (remote)
 Blake Elias   
-James Weis, Nest.Bio  (morning)  
+Conor White-Sullivan, Roam  
 Jodi Schneider, Linked data + meta-science (remote)  
 Dan Whaley (remote)  
+James Weis, Nest.Bio  (morning)  
+Mark Weber, DCI + IBM
 
 Invites out: Helen Bailey, Erin Fahy, Christina Harlowe, Adam Marblestone
