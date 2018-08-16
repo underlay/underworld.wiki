@@ -34,15 +34,16 @@ Danny Hillis, KFG
 SJ Klein, KFG  
 Joel Gustafson, KFG + PL   
 Gabe Stein, KFG  
+Catherine Ahearn, KFG
 
 Matt Zumwalt, Protocol Labs    
 Sarah Schwettmann, Neuro  
 Chris Taggart, Open Corporates   
 Alan Ransil, Cool Composites + PL  
 Conor White-Sullivan, Roam  
-James Weis, Nest.Bio  (morning)  
 Victoria Stodden (remote)
 Blake Elias   
+James Weis, Nest.Bio  (morning)  
 Jodi Schneider, Linked data + meta-science (remote)  
 Dan Whaley (remote)  
 
