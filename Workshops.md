@@ -38,7 +38,7 @@ Travis Rich, KFG
 Sarah Schwettmann, Neuro  
 
 Matt Zumwalt, Protocol Labs    
-Jessica Polka, ASAP Bio (afternoon)
+Jessica Polka, ASAP Bio (afternoon)  
 Chris Taggart, Open Corporates   
 Alan Ransil, Cool Composites + PL  
 Blake Elias   
