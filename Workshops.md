@@ -38,7 +38,7 @@ Travis Rich, KFG
 Sarah Schwettmann, Neuro  
 
 Matt Zumwalt, Protocol Labs    
-Jessica Polka, ASAP Bio (afternoon)  
+Jessica Polka, ASAP Bio  
 Chris Taggart, Open Corporates   
 Alan Ransil, Cool Composites + PL  
 Blake Elias   
@@ -48,8 +48,9 @@ Mark Weber, DCI + IBM  (lunch)
 
 **Remote participation**  
 Victoria Stodden (remote)  
-Kurt Bollacker, Metaweb (remote)
+Kurt Bollacker, Long Now (remote)  
 Jodi Schneider, Linked data + meta-science (remote)  
 Dan Whaley (remote)  
+Bertram Ludaescher, Whole Tale (remote)
 
 Invites out: Helen Bailey, Erin Fahy, Christina Harlowe, Adam Marblestone, Girija Goyal
