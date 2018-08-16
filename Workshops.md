@@ -41,13 +41,15 @@ Matt Zumwalt, Protocol Labs
 Jessica Polka, ASAP Bio (afternoon)
 Chris Taggart, Open Corporates   
 Alan Ransil, Cool Composites + PL  
-Victoria Stodden (remote)  
 Blake Elias   
 Conor White-Sullivan, Roam  
+James Weis, Nest.Bio  (morning)  
+Mark Weber, DCI + IBM  (lunch)
+
+**Remote participation**  
+Victoria Stodden (remote)  
 Kurt Bollacker, Metaweb (remote)
 Jodi Schneider, Linked data + meta-science (remote)  
 Dan Whaley (remote)  
-James Weis, Nest.Bio  (morning)  
-Mark Weber, DCI + IBM  (lunch)
 
 Invites out: Helen Bailey, Erin Fahy, Christina Harlowe, Adam Marblestone, Girija Goyal
