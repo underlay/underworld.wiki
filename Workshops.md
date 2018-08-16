@@ -35,17 +35,19 @@ Gabe Stein, KFG
 Joel Gustafson, KFG + PL   
 SJ Klein, KFG  
 Travis Rich, KFG   
+Sarah Schwettmann, Neuro  
 
 Matt Zumwalt, Protocol Labs    
-Sarah Schwettmann, Neuro  
+Jessica Polka, ASAP Bio (afternoon)
 Chris Taggart, Open Corporates   
 Alan Ransil, Cool Composites + PL  
-Victoria Stodden (remote)
+Victoria Stodden (remote)  
 Blake Elias   
 Conor White-Sullivan, Roam  
+Kurt Bollacker, Metaweb (remote)
 Jodi Schneider, Linked data + meta-science (remote)  
 Dan Whaley (remote)  
 James Weis, Nest.Bio  (morning)  
-Mark Weber, DCI + IBM
+Mark Weber, DCI + IBM  (lunch)
 
-Invites out: Helen Bailey, Erin Fahy, Christina Harlowe, Adam Marblestone
+Invites out: Helen Bailey, Erin Fahy, Christina Harlowe, Adam Marblestone, Girija Goyal
