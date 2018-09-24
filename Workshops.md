@@ -47,8 +47,8 @@ James Weis, Nest.Bio  (morning)
 Mark Weber, DCI + IBM  (lunch)
 
 **Remote participation**  
-Victoria Stodden (remote)  
-Kurt Bollacker, Long Now (remote)  
-Jodi Schneider, Linked data + meta-science (remote)  
-Dan Whaley (remote)  
-Bertram Ludaescher, Whole Tale (remote)
+Victoria Stodden 
+Kurt Bollacker, Long Now 
+Jodi Schneider, Linked data + meta-science 
+Dan Whaley 
+Bertram Ludaescher, Whole Tale 
