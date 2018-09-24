@@ -52,5 +52,3 @@ Kurt Bollacker, Long Now (remote)
 Jodi Schneider, Linked data + meta-science (remote)  
 Dan Whaley (remote)  
 Bertram Ludaescher, Whole Tale (remote)
-
-Invites out: Helen Bailey, Erin Fahy, Christina Harlowe, Adam Marblestone, Girija Goyal
