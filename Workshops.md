@@ -1,10 +1,10 @@
-## Underlay workshop ℵ: August 17, 2018
+## [Underlay](http://underlay.mit.edu) workshop ℵ: August 17, 2018
 **When**:  Friday, August 17. 1000-1600 EST  
 **Where**: MIT Media Lab, E15-466  
 **Who**:   15 people in Cambridge + remote links  
 **What**:  Discussion, compiled essays from attendees (what + why they built), sheet of examples. 
 
-Come learn about the [Underlay project](http://underlay.mit.edu]) and share your ideas about the current state of public knowledge graphs and their provenance.
+Come discuss the Underlay and the current state of public knowledge graphs and their provenance.
 
 We will have 4 brief topical sessions, with followups in the afternoon.  Remote participation welcome - let us know if you are interested in joining for part of the day.  
 
