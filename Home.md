@@ -1,5 +1,5 @@
 ## Examples
-[Research](Use_cases)
+[Research](Use_cases#Research)
 
 ## Notes
 [Abstractions](https://github.com/underlay/blueprints/blob/master/assertions.md)   
