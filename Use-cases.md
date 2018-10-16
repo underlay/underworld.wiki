@@ -1,4 +1,7 @@
 ### Research workflow
+Inspect the network 
+  --> See what nodes and services exist.  (observe self, Relay-8, MITP, PubPub, Shoah, Unpaywall, DPLA, Meta, a few entity resolvers)
+  -->   
 Ask Shoah for cat of [media] about [Treblinca]  
   --> name resolve treblinca (show options)  
   --> return ident of cat (show alternatives, cluster)  
@@ -12,3 +15,5 @@ Find reference cited in video desc. (string)
   --> view paper? and metadata (local graph, playground-style)  
 Add info on one of the above nodes  
   --> note it was referenced in another paper. 
+
+**Related **
