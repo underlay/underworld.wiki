@@ -1,7 +1,7 @@
 ### Research workflow
-Inspect the network 
-  --> See what nodes and services exist.  (observe self, Relay-8, MITP, PubPub, Shoah, Unpaywall, DPLA, Meta, a few entity resolvers)
-  -->   
+Inspect the network  
+  --> See what nodes exist (and some past memory via relay?  self, Relay-8, MITP, PubPub, Shoah, Unpaywall, DPLA, Meta)
+  --> See what services exist (including relaying + a few entity resolvers)  
 Ask Shoah for cat of [media] about [Treblinca]  
   --> name resolve treblinca (show options)  
   --> return ident of cat (show alternatives, cluster)  
