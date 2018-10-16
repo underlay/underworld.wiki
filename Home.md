@@ -1,3 +1,6 @@
+## Examples
+[Research](Use case#Research)
+
 ## Notes
 [Abstractions](https://github.com/underlay/blueprints/blob/master/assertions.md)   
 [Assertions](https://github.com/underlay/blueprints/blob/master/abstractions.md)   
