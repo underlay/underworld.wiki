@@ -1,5 +1,6 @@
 ## Examples
-[Research workflow](Use%20cases#Research%20workflow)
+[Research workflow](Use%20cases#Research%20workflow)  
+[Components](Components)
 
 ## Notes
 [Abstractions](https://github.com/underlay/blueprints/blob/master/assertions.md)   
