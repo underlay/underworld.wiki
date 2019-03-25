@@ -1,7 +1,7 @@
 # Definitions
 
 ## Network
-An **underlay network** is a collection of underlay _nodes_ which _store_ [assertions] + other data, use shared _protocols_ to communicate, and exchange _queries_ + responses with one another.  Communications pass through _interfaces_, and queries may be processed within a node by a _resolver_ which explores interpretations of the query that it could answer.  Other interfaces can communicate directly with people or machines outside of the network. 
+An **underlay network** is a collection of underlay _nodes_ which _store_ [assertions](Assertions) + other data, use shared _protocols_ to communicate, and exchange _queries_ + responses with one another.  Communications pass through _interfaces_, and queries may be processed within a node by a _resolver_ which explores interpretations of the query that it could answer.  Other interfaces can communicate directly with people or machines outside of the network. 
 
 * **Nodes** have some storage and processing capacity.
 * **Protocols** include registration with the network, identification to others, querying and responding.
