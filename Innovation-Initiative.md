@@ -1,0 +1,1 @@
+The I³ (Innovation Information Iniviative) is a data collaborative including complete standard global datasets about patents and scholarship, open to the public and focused on open-access and freely-licensed data, supporting contributions of new data facets and derivative or synthetic data linked to those standard datasets. 
