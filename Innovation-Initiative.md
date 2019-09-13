@@ -7,6 +7,9 @@ The **I³** (Innovation Information Iniviative) is a data collaborative includin
 **A metrics catalog** of bibliographic metrics, for papers, authors, journals, funders.  Drawing on altmetric and scaling science work.
 > Target: a public interface for choosing and evaluating metrics on a selected citation graph, by spring 2020
 
+**Characterizing a collaboration graph**: designing functions that compute the structure of a collaboration graph, providing a structure as descriptive as the current set of ~40 hand-constructed metrics.   
+> Target: ?
+
 Metrics currently implemented on author -> year relationship in scaling science:
 
 |property                       |type   |description|
@@ -51,8 +54,3 @@ Metrics currently implemented on author -> year relationship in scaling science:
 |venueTotalPapersMean           |FLOAT  | Mean of the total number of papers published in venues author has published in           |
 |venueTotalPapersMin            |INTEGER|           |
 |weightedPageRank               |FLOAT  | In coauthor network          |
-
-
-
-**Characterizing a collaboration graph**: designing functions that compute the structure of a collaboration graph, providing a structure as descriptive as the current set of ~40 hand-constructed metrics.   
-> Target: ?
