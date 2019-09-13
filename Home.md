@@ -9,6 +9,9 @@
 [Links](https://github.com/underlay/blueprints/blob/master/links.md)  
 [Islands](https://github.com/underlay/blueprints/blob/master/islands.md)
 
+## Projects
+[Innovation Initiative](Innovation%20Initiative)
+
 ## Events 
 [Workshops](Workshops) : Workshop ℵ on August 17 at the MIT Media Lab.
 
