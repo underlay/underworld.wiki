@@ -1,4 +1,4 @@
-The **I³** (Innovation Information Iniviative) is a data collaborative including complete standard global datasets about patents and scholarship, open to the public and focused on open-access and freely-licensed data, supporting contributions of new data facets and derivative or synthetic data linked to those standard datasets. 
+The **I³** (Innovation Information Initiative) is a data collaborative including complete standard global datasets about patents and scholarship, open to the public and focused on open-access and freely-licensed data, supporting contributions of new data facets and derivative or synthetic data linked to those standard datasets. 
 
 ### Near-term projects
 **The Lens Lab** -- a portal to Lens.org, hosted at MIT and providing bulk access to data and metadata about publications by MIT faculty and students, allowing browsing that data, training models on it, and updating + cleaning it.
