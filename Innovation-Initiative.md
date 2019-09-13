@@ -8,6 +8,7 @@ The **I³** (Innovation Information Iniviative) is a data collaborative includin
 > Target: a public interface for choosing and evaluating metrics on a selected citation graph, by spring 2020
 
 Metrics currently implemented on author -> year relationship in scaling science:
+
 |property                       |type   |description|
 |-------------------------------|-------|-----------|
 |authorAge                      |INTEGER| Years since first paper published         |
