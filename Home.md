@@ -15,3 +15,5 @@
 ## Events 
 [Workshops](Workshops) : Workshop ℵ on August 17 at the MIT Media Lab.
 
+## Misc
+[Related concepts]
