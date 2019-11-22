@@ -3,12 +3,6 @@
 [Research workflow](Use%20cases#Research%20workflow)  
 [Components](Components)
 
-## Notes
-[Abstractions](https://github.com/underlay/blueprints/blob/master/assertions.md)  
-[Assertions](https://github.com/underlay/blueprints/blob/master/abstractions.md)  
-[Links](https://github.com/underlay/blueprints/blob/master/links.md)  
-[Islands](https://github.com/underlay/blueprints/blob/master/islands.md)
-
 ## Projects
 [Innovation Initiative](Innovation%20Initiative)
 
