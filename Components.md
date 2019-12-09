@@ -1,6 +1,8 @@
 The underlay is a data model and set of protocols that facilitate data interoperability 
 and federated services such as distribution, discovery, cleanup, alignment, subscription. 
 
+_Some of the components below describe an older conception of the model; being updated as of 12/19_.
+
 # Underlay Data Model
 The underlay data model describes an entity used in the protocols: an 'assertion'. 
 An assertion is a claim by a source, with detailed provenance. It is schema agnostic.
