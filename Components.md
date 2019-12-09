@@ -39,7 +39,7 @@ Serach for assertions with unstructured language, Returns formatted or summarize
 
 ## Identification
 ### Service: Registration
-Register a key or identifier with the service.  
+Register a key or identifier with the service.
 
 ### Service: Validation
 
@@ -47,6 +47,24 @@ Register a key or identifier with the service.
 An underlay node is not an officially supported element. 
 A node is a configuration of one or more underlay services packaged in a way to let people participate in an application. 
 Running a node means running software that makes you part of a network supporting specific applications and services.
+
+## Registries
+A node w/ id mgmt, policy management, timestamping?  
+[what makes a healthy/unhealthy registry?]
+
+Catalog of registries --> 
+
+
+### Package server
+Registries run these; clients also run these.  See https://github.com/underlay/pkgs
+
+Imagine CLI tools invoking this on the equivalent of `upm-get`; and end users run these w/ their own index packages. That's how you retrieve and manage local data.  Then the target `styx` interface can be as a plugin for `pkgs`.
+
+Build arbitrary indices for data in your index package.  That shows the data you want to index (in a db sense); it will pipe in appropriate data [things matching a certain shape] for you to run efficient local queries.  A styx index would let you do subgraph queries; there could be others too.  This is where you can get fulltext pdf search or _postgres_ or _sparql_ parsing.  
+
+You could have your user acct on a registry, but also production services available via the registry.  --> service to charge for.  [contrast w graphql service ecosystem]  'everything in your user pkg will get into postgres, via this connection' -- w webhooks &c.  Bus model is accessibility.  
+
+"_why does everyone use graphql but not datalog?_" --> https://news.ycombinator.com/item?id=21738331
 
 ----
 
