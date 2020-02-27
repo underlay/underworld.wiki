@@ -30,7 +30,7 @@ Common metadata fields include
 {name, versions, authors, maintainers, license, URIs, creation and update times}
 
 ## Publishing a package to a registry
-A package can be published to a registry by running [ perse publish ] from the command line.
+A package can be published to a registry [describe] from the command line.
 This will [pin the package and metadata describing the package] to the registry. 
 
 [tagging a package]
