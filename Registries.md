@@ -1,0 +1,48 @@
+An underlay registry is a collection of [packages](https://github.com/underlay/overview/blob/master/PACKAGES.md) and interfaces that provide package information.
+
+To resolve package names, the Underlay talks to a registry.  Registries must implement [the underlay registry spec] for reading package information, and can also support interfaces for publishing packages and managing information about packages and users.  
+
+Underlay tools are configured by default to use the public registry at registry.underlay.org.
+[link] 
+
+## The default registry
+[summary of r.ul.org interfaces + policies] [link to design doc]
+[summary of the code it runs] [link to repo]
+
+### Running your own registry
+[replicate the code + design of the default registry]
+
+## Resolving package names
+Every package has a unique URI managed by its parent registry, with a human-readable _package-name_ as the last path element of the URI, with no query or fragment components.  
+A URL path to a registry is given as the @base context for JSON-LD data, so that packages can be referenced within that context as "@id": "package-name"
+
+### Package metadata 
+Metadata [associated with] packages is used to identify the requested version of a package, and associated dependencies. 
+
+[how to inspect metadata about a [version of a] package]
+
+Common metadata fields include
+{name, versions, authors, maintainers, license, URIs, creation and update times}
+
+## Publishing a package to a registry
+A package can be published to a registry by running [ perse publish ] from the command line.
+This will [pin the package and metadata describing the package] to the registry. 
+
+[tagging a package]
+
+### Updating a package
+[managing package information]
+[versioning] 
+Changes to a package or its metadata should update its version.
+
+### Deprecating a package
+[deprecate]
+[unpublish]
+
+## Accessing packages via a registry
+[inspecting metadata]
+[reading a package]
+[installing to a local package server]
+
+## Managing user account information
+[creating an account; logging in]
