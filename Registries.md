@@ -6,8 +6,10 @@ Underlay tools are configured by default to use the public registry at registry.
 [link] 
 
 ## The default registry
-[summary of r.ul.org interfaces + policies] [link to design doc]  
-[summary of the code it runs] [link to repo]
+A default registry is maintained at registry.underlay.org, including a common set of public packages.
+
+[summary of r.ul.org interfaces + policies] [summary of packages]
+[summary of the code it runs] [link to repo + design doc]
 
 ### Running your own registry
 [replicate the code + design of the default registry]
