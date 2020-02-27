@@ -1,6 +1,6 @@
-> > _This is a concept for a future registries doc_
+> > _concept for a future registries doc_
 
-
+  
 An underlay registry is a collection of [packages](https://github.com/underlay/overview/blob/master/PACKAGES.md) and interfaces that provide package information.
 
 To resolve package names, the Underlay talks to a registry.  Registries must implement [the underlay registry spec] for reading package information, and can also support interfaces for publishing packages and managing information about packages and users.  
