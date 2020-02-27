@@ -6,7 +6,7 @@ Underlay tools are configured by default to use the public registry at registry.
 [link] 
 
 ## The default registry
-[summary of r.ul.org interfaces + policies] [link to design doc]
+[summary of r.ul.org interfaces + policies] [link to design doc]  
 [summary of the code it runs] [link to repo]
 
 ### Running your own registry
@@ -31,17 +31,18 @@ This will [pin the package and metadata describing the package] to the registry.
 [tagging a package]
 
 ### Updating a package
-[managing package information]
-[versioning] 
+[managing package information]  
+[versioning]  
+
 Changes to a package or its metadata should update its version.
 
 ### Deprecating a package
-[deprecate]
+[deprecate]  
 [unpublish]
 
 ## Accessing packages via a registry
-[inspecting metadata]
-[reading a package]
+[inspecting metadata]  
+[reading a package]  
 [installing to a local package server]
 
 ## Managing user account information
