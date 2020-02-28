@@ -1,4 +1,5 @@
 > > _draft for a future registries doc_
+> > _refine + unify language about registries vs package servers_
 
 An underlay registry is a _package server_ with [a web interface, a way of dealing with users]
 
