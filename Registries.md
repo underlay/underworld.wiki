@@ -30,7 +30,8 @@ Common metadata fields include
 {name, versions, authors, maintainers, license, URIs, creation and update times}
 
 ## Publishing a package to a registry
-A package can be published to a registry [describe] from the command line.
+A package can be published to a registry [describe] from [the command line; a local _package server_?].
+A package can be uploaded to a registry through the registry's web site.
 This will [pin the package and metadata describing the package] to the registry. 
 
 [tagging a package]
@@ -48,7 +49,10 @@ Changes to a package or its metadata should update its version.
 ## Accessing packages via a registry
 [inspecting metadata]  
 [reading a package]  
-[installing to a local package server]
+[installing/adding to a local _package server_]
+
+## Mirroring a registry
+[Mirror the pinset of an existing registry: gain a quick local copy]
 
 ## Managing user account information
 [creating an account; logging in]
