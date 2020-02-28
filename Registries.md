@@ -1,4 +1,4 @@
-> > _concept for a future registries doc_
+> > _draft for a future registries doc_
 
   
 An underlay registry is a collection of [packages](https://github.com/underlay/overview/blob/master/PACKAGES.md) and interfaces that provide package information.
