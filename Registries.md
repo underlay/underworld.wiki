@@ -11,7 +11,7 @@ Underlay tools are configured by default to use the public registry at registry.
 ## The default registry
 A default registry is maintained at registry.underlay.org, including a common set of public packages.
 
-[summary of r.ul.org interfaces + policies] [summary of packages]
+[summary of r.ul.org interfaces + policies] [summary of packages]   
 [summary of the code it runs] [link to repo + design doc]
 
 ### Running your own registry
@@ -30,11 +30,12 @@ Common metadata fields include
 {name, versions, authors, maintainers, license, URIs, creation and update times}
 
 ## Publishing a package to a registry
-A package can be published to a registry [describe] from [the command line; a local _package server_?].
-A package can be uploaded to a registry through the registry's web site.
+A package can be published to a registry [describe] from [the command line; your local _[package server](https://github.com/underlay/pkgs)_?].
+
+A package can also be uploaded to a registry through the registry's web site.
 This will [pin the package and metadata describing the package] to the registry. 
 
-[tagging a package]
+[tagging a package: descriptions, keywords]
 
 ### Updating a package
 [managing package information]  
@@ -49,10 +50,13 @@ Changes to a package or its metadata should update its version.
 ## Accessing packages via a registry
 [inspecting metadata]  
 [reading a package]  
-[installing/adding to a local _package server_]
+[installing/adding to your local _package server_]
 
 ## Mirroring a registry
 [Mirror the pinset of an existing registry: gain a quick local copy]
+   
+[Does it make sense to think about mirroring a local package server?]
+  The root of each package server can be a root that others can add or update from
 
 ## Managing user account information
 [creating an account; logging in]
