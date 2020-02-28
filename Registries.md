@@ -1,6 +1,7 @@
 > > _draft for a future registries doc_
 
-  
+An underlay registry is a _package server_ with [a web interface, a way of dealing with users]
+
 An underlay registry is a collection of [packages](https://github.com/underlay/overview/blob/master/PACKAGES.md) and interfaces that provide package information.
 
 To resolve package names, the Underlay talks to a registry.  Registries must implement [the underlay registry spec] for reading package information, and can also support interfaces for publishing packages and managing information about packages and users.  
@@ -15,7 +16,7 @@ A default registry is maintained at registry.underlay.org, including a common se
 [summary of the code it runs] [link to repo + design doc]
 
 ### Running your own registry
-[replicate the code + design of the default registry]
+[replicate the code + design of the default registry?] 
 
 ## Resolving package names
 Every package has a unique URI managed by its parent registry, with a human-readable _package-name_ as the last path element of the URI, with no query or fragment components.  
