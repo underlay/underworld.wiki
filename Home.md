@@ -1,14 +1,13 @@
-**Past notes**:
+**Miscellaneous past notes**:
 
-## Workflow
+## Components and flow 
 [Minimal API](https://github.com/underlay/underlay-api)   
+[Components](Components)   
 [Protocol Roadmap](https://github.com/underlay/overview/blob/master/roadmap.md)
+[Registries](Registries)
 
-## Examples
-[Components](Components)  
+## Examples: use cases, layers
 [Research workflow](Use%20cases#Research%20workflow)  
-
-## Projects
 [Innovation Initiative](Innovation%20Initiative)
 
 ## Events 
