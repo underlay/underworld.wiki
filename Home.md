@@ -4,7 +4,7 @@
 [Minimal API](https://github.com/underlay/underlay-api)   
 [Components](Components)   
 [Protocol Roadmap](https://github.com/underlay/overview/blob/master/roadmap.md)  
-[Registries](Registries)
+[Registries](Registries)  
 [Related concepts](Related%20concepts) and glossary
 
 ## Examples: use cases, layers
