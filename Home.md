@@ -18,10 +18,10 @@ One [research workflow](Use%20cases#Research%20workflow)
 
 ## Events 
 [Workshops](Workshops) :  
-   Workshop ℵ at the MIT Media Lab.
-   Workshop ℵ₁ - context
-   Workshop ℵ₂ - knowledge collaboratives
-   [Structuring collective knowledge](Structuring-collective-knowledge) - IAP course
+   Workshop ℵ at the MIT Media Lab.  
+   Workshop ℵ₁ - context  
+   Workshop ℵ₂ - knowledge collaboratives  
+   [Structuring collective knowledge](Structuring-collective-knowledge) - IAP course 
 
 ## Other drafts
 [Related concepts](Related%20concepts) 
