@@ -1,5 +1,5 @@
-> > _draft for a future registries doc_
-> > _refine + unify language about registries vs collection servers_
+> _Draft for a future registries overview_
+> _Refine + unify language about registries vs collection servers_
 
 An Underlay **registry** is a _collection server_ with [a web interface, a way of dealing with users]
 
