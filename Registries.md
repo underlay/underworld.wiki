@@ -1,9 +1,9 @@
 > > _draft for a future registries doc_
 > > _refine + unify language about registries vs collection servers_
 
-An underlay registry is a _collection server_ with [a web interface, a way of dealing with users]
+An Underlay **registry** is a _collection server_ with [a web interface, a way of dealing with users]
 
-An underlay registry is a catalog of [packages](https://github.com/underlay/overview/blob/master/PACKAGES.md)/collections and interfaces that provide information about them.
+A registry is a catalog of [packages](https://github.com/underlay/overview/blob/master/PACKAGES.md)/collections and interfaces that provide information about them.
 
 To resolve collection names, the Underlay talks to a registry.  
 
@@ -13,60 +13,60 @@ Underlay tools are configured by default to use the public registry-index at reg
 The first registry is [R1](https://r1.underlay.org).
 
 ## The default registry
-A default registry is maintained at r1.underlay.org, including a common set of public packages.
+A default registry is maintained at r1.underlay.org, including a common set of public collections.
 
-[summary of r1.ul.org interfaces + policies] [summary of packages]      
+[summary of r1.ul.org interfaces + policies] [summary of collections]      
 [summary of the code it runs] [link to repo + design doc]
 
 ### Running your own registry
 [replicate the code + design of the default registry?] [indicate design to allow this]   
 
-## Resolving package names
-Every package has a unique URI managed by its parent registry, with a human-readable _package-name_ as the last path element of the URI, with no query or fragment components.  
+## Resolving collection names
+Every collection has a unique URI managed by its parent registry, with a human-readable collection-name_ as the last path element of the URI, with no query or fragment components.  
 
-A URL path to a registry is given as the @base context for JSON-LD data, so that packages can be referenced within that context as "@id": "package-name"
+A URL path to a registry is given as the @base context for JSON-LD data, so that collections can be referenced within that context as "@id": "collection-name"
 
-### Package metadata 
-Metadata [associated with] packages is used to identify the requested version of a package, and associated dependencies. 
+### Collection metadata 
+Metadata [associated with] collections is used to identify the requested version of a collection, and associated dependencies. 
 
-[how to inspect metadata about a [version of a] package]
+[how to inspect metadata about a [version of a] collection]
 
 Common metadata fields include
 {name, versions, authors, maintainers, license, URIs, creation time, update times}
 
-## Publishing a package to a registry
-A package can be published to a registry [describe] using a command line tool [link] or from a local _[package server](https://github.com/underlay/pkgs)_.
+## Publishing a collection to a registry
+A collection can be published to a registry [describe] using a command line tool [link] or from a local _[collection server](https://github.com/underlay/pkgs)_.
 
-Most registries have an HTTP interface, and packages can also be published through the registry's own web site.
+Most registries have an HTTP interface, and collections can also be published through the registry's own web site.
 
-Successfully publishing a package to a registry (registries implement policies which may impose filters or approval steps) will [pin the package and metadata describing the package] to the registry.  If a registry has a distribution arrangement with others, this may add the package to the relevant [collaborative cluster](https://blog.ipfs.io/2020-01-09-collaborative-clusters/). 
+Successfully publishing a collection to a registry (registries implement policies which may impose filters or approval steps) will [pin the collection and metadata describing the collection] to the registry.  If a registry has a distribution arrangement with others, this may add the collection to the relevant [collaborative cluster](https://blog.ipfs.io/2020-01-09-collaborative-clusters/). 
 
-Packages can be tagged by others (curators) with descriptions or keywords [or other relations?].
+Collections can be tagged by others (curators) with descriptions or keywords [or other relations?].
 
-### Updating a package
-Changes to a package or its metadata should update its version.
+### Updating a collection 
+Changes to a collection or its metadata should update its version.
 
-Packages should list a maintainer, signer, and sources where possible. 
+Collections should list a maintainer, signer, and sources where possible. 
 
-[managing package information]  
-[managing package maintainers]   
+[managing collection information]  
+[managing collection maintainers]   
 [versioning]  
 [signing]  
 
 
-### Deprecating a package
+### Deprecating a collection 
 [deprecation]  
 [unpublishing and unpinning]  
 
-## Accessing packages via a registry
+## Accessing collections via a registry
 [inspecting metadata]  
-[reading a package]  
-[installing/adding to your local _package server_]  
+[reading a collection]  
+[installing/adding to your local _collection server_]  
 
 ## Mirroring a registry
 [Pinset orchestration: getting a quick local copy, joining a collaborative cluster]  
    
-  The root of each package server can be a root that others can add or update from
+  The root of each collection server can be a root that others can add or update from
 
 ## Managing user account information
 [creating an account; logging in]  
