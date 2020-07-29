@@ -1,7 +1,7 @@
-> _Draft for a future registries overview_
+> _Draft for a future registries overview_   
 > _Refine + unify language about registries vs collection servers_
 
-An Underlay **registry** is a _collection server_ with [a web interface, a way of dealing with users]
+An Underlay **registry** is a _collection server_ with [a web interface, a way of dealing with users, other policies]
 
 A registry is a catalog of [packages](https://github.com/underlay/overview/blob/master/PACKAGES.md)/collections and interfaces that provide information about them.
 
