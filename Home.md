@@ -2,7 +2,7 @@
 
 ## Components and flow 
 [Minimal API](https://github.com/underlay/underlay-api)   
-[Protocol Roadmap](https://github.com/underlay/overview/blob/master/roadmap.md)  
+[Protocol Roadmap](https://github.com/underlay/underworld/blob/master/roadmap.md)  
 
 [Registries](Registries)  
 [Packaging](Packaging)  
