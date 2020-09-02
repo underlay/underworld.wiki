@@ -1,4 +1,4 @@
-**Miscellaneous past notes**:
+# Past notes, [HISTORICAL] unless noted otherwise
 
 ## Components and flow 
 [Minimal API](https://github.com/underlay/underlay-api)   
